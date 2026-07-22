@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cloud-links-dpb-16-s64
+    env: static
+    staticPublishPath: .
+    buildCommand: ""
+    pullRequestPreviewsEnabled: false
